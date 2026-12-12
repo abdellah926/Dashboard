@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "TradeVault — Local Trading Journal",
+  "short_name": "TradeVault",
+  "description": "Offline-first trading progress dashboard with TradeZella analytics and automatic QR code scanning.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#080A0D",
+  "background_color": "#080A0D",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
